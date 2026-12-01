@@ -12,7 +12,7 @@ function source(bundle, url) {
 }
 
 function apply(bundle, given = {}) {
-  return obfuscate.transform(bundle, { transformOptions: obfuscate.options(given) })
+  return obfuscate.transform(bundle, { options: obfuscate.options(given) })
 }
 
 test('obfuscates modules and preserves exports', (t) => {

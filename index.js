@@ -32,6 +32,6 @@ module.exports = {
   },
 
   transform(bundle, context) {
-    return obfuscate(bundle, context.transformOptions)
+    return obfuscate(bundle, context.options)
   }
 }
