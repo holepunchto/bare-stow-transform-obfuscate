@@ -1,6 +1,6 @@
 {
   "name": "bare-stow-transform-obfuscate",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Obfuscate the modules of a stowed bundle",
   "exports": {
     "./package": "./package.json",
